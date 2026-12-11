@@ -64,14 +64,14 @@ To combine engineering knowledge, creativity, and software development to build 
 - Android Studio
 
 ### Other Technical Interests
+- KiCad
+- MATLAB
 - Artificial Intelligence
 - Cybersecurity
 - Data Analysis
-- MATLAB
-- KiCad
 
 ### Currently Learning
-- Advanced Software Development
+- Cloud Computing
 - Embedded Systems
 - Automation and Control Systems
-- Cloud Computing
+- Advanced Software Development
