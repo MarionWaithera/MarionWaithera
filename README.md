@@ -9,8 +9,8 @@ I enjoy transforming ideas into practical solutions, exploring new technologies,
 ## About Me
 
 - 🎓 Control and Instrumentation Engineering student at JKUAT.
-- 💻 Interested in software development and problem-solving.
 - ⚙️ Passionate about electronics, automation, and embedded systems.
+- 💻 Interested in software development and problem-solving.
 - 🧠 Exploring artificial intelligence, cybersecurity, and data analysis.
 - 🚀 Creator and originator of MoneyWise, a personal finance management application.
 
@@ -18,9 +18,9 @@ I enjoy transforming ideas into practical solutions, exploring new technologies,
 
 - Control Systems and Instrumentation
 - Python and C/C++
-- Software Development
 - Electronics and Embedded Systems
 - Arduino, ESP32 and STM32
+- Software Development
 - Artificial Intelligence
 - Cybersecurity
 - Data Analysis
