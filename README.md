@@ -42,3 +42,36 @@ To combine engineering knowledge, creativity, and software development to build 
 ---
 
 *Learning. Building. Innovating. Growing.* 🇰🇪
+
+## 🛠️ Skills & Technologies
+
+### Programming
+- Python
+- C
+- C++
+
+### Engineering & Electronics
+- Control and Instrumentation
+- Electronics
+- Arduino
+- ESP32
+- STM32
+
+### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+- Android Studio
+
+### Other Technical Interests
+- Artificial Intelligence
+- Cybersecurity
+- Data Analysis
+- MATLAB
+- KiCad
+
+### Currently Learning
+- Advanced Software Development
+- Embedded Systems
+- Automation and Control Systems
+- Cloud Computing
