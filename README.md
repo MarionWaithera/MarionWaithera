@@ -35,6 +35,12 @@ MoneyWise is a personal finance management application designed to help users tr
 
 It started as my own idea and grew into a practical software project through research, development, testing, and continuous improvement.
 
+📲 **Try MoneyWise on Android**
+
+[⬇️ Download MoneyWise APK](https://github.com/MarionWaithera/MoneyWise/releases/latest/download/app-release.apk)
+
+[Explore the source code](https://github.com/MarionWaithera/MoneyWise)
+
 ## My Mission
 
 To combine engineering knowledge, creativity, and software development to build innovative solutions that solve real-world problems.
